@@ -31,6 +31,7 @@ WordPress (سایت، عضویت، پرداخت، پنل) → Analysis Gateway (
 - [برآورد اقتصادی و قیمت‌گذاری فرضی](docs/ECONOMICS.md)
 - [مجوز BrsApi و تصمیم‌های باز](docs/LEGAL-AND-DECISIONS.md)
 - [نقشه راه توسعه](docs/ROADMAP.md)
+- [موتور تحلیل بنیادی، ارزش‌گذاری و تریگر ورود (مرحله تحقیق و توسعه پیشنهادی)](docs/FUNDAMENTAL-ANALYSIS-ENTRY-TRIGGERS.md)
 - [راهنمای ادامه پروژه در جلسه بعد](docs/RESUME-NEXT-SESSION.md)
 
 قیمت‌های محصول و هزینه‌های زیرساخت، فرضیات اولیه هستند و به مجوز داده، آزمون ظرفیت و هزینه واقعی مصرف وابسته‌اند.
