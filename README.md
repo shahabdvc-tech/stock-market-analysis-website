@@ -41,3 +41,14 @@ WordPress (سایت، عضویت، پرداخت، پنل) → Analysis Gateway (
 ## اسناد تحقیقاتی تکمیلی
 - [الزامات بومی‌سازی بورس ایران](docs/IRAN-MARKET-LOCALIZATION.md)
 - [کاتالوگ الگوریتم‌ها](docs/ALGORITHM-CATALOG.md)
+
+## تحلیل صنعت‌محور، تریگر و گزارش مستند (طراحی 0.1)
+- [INDUSTRY-CLASSIFICATION.md](docs/INDUSTRY-CLASSIFICATION.md)
+- [SECTOR-FUNDAMENTAL-MODELS.md](docs/SECTOR-FUNDAMENTAL-MODELS.md)
+- [INDUSTRY-STOCK-RANKING.md](docs/INDUSTRY-STOCK-RANKING.md)
+- [FIBONACCI-PITCHFORK-ENGINE.md](docs/FIBONACCI-PITCHFORK-ENGINE.md)
+- [INVESTMENT-EVIDENCE-REPORT.md](docs/INVESTMENT-EVIDENCE-REPORT.md)
+- [PRIORITY-WATCHLIST.md](docs/PRIORITY-WATCHLIST.md)
+- [SIGNAL-PERFORMANCE-TRACKING.md](docs/SIGNAL-PERFORMANCE-TRACKING.md)
+
+ممیزی داده پیش از پیاده‌سازی؛ هیچ تغییر در پروژه گردآوری داده بدون مجوز جداگانه.
