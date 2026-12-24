@@ -52,3 +52,9 @@ WordPress (سایت، عضویت، پرداخت، پنل) → Analysis Gateway (
 - [SIGNAL-PERFORMANCE-TRACKING.md](docs/SIGNAL-PERFORMANCE-TRACKING.md)
 
 ممیزی داده پیش از پیاده‌سازی؛ هیچ تغییر در پروژه گردآوری داده بدون مجوز جداگانه.
+
+## طراحی اجرایی 0.2
+- [EXECUTION-ARCHITECTURE.md](docs/EXECUTION-ARCHITECTURE.md)
+- [RESULTS-DATA-MODEL.md](docs/RESULTS-DATA-MODEL.md)
+- [PROCESSING-SCHEDULE.md](docs/PROCESSING-SCHEDULE.md)
+- [RESOURCE-BUDGET.md](docs/RESOURCE-BUDGET.md)
