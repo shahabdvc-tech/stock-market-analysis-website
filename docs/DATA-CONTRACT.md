@@ -6,7 +6,7 @@
 - `public.market_price_history`: تاریخچه معاملات؛ پنجره ۳۶۵ روز تقویمی.
 - `public.market_ownership_history`: حقیقی‌حقوقی؛ پنجره ۳۶۵ روز تقویمی.
 - `public.market_history_targets` و `public.market_history_allowlist`: وضعیت پوشش تاریخچه ۷۹۶ نماد مصوب؛ این محدودیت به تعداد نمادهای بازار لحظه‌ای تعمیم نمی‌یابد.
-- `public.codal_announcements`: اطلاعیه‌ها در پنجره ۹۰ روزه؛ عنوان/لینک/پیوست، بدون متن کامل PDF/Excel.
+- `public.codal_announcements`: اطلاعیه‌ها در پنجره ۳۶۵ روزه؛ عنوان/لینک/پیوست، بدون متن کامل PDF/Excel در جدول؛ Reader موجود مسیر مجاز دریافت موردی است.
 - `public.codal_sync_control` و `public.codal_day_queue`: وضعیت پوشش صفحات و روزها.
 
 ## هر پاسخ API تحلیلی باید شامل
@@ -22,3 +22,7 @@
 
 ## مرز دسترسی
 خواندن از Supabase با حساب و سطح دسترسی محدود؛ اجرای توابع گردآوری یا اصلاح دیتابیس در حیطه محصول سایت نیست.
+
+
+## هماهنگی نسخه 0.3
+مرجع ترتیب اجرا و وضعیت جاری: [MASTER-ROADMAP](../MASTER-ROADMAP.md) و [PROJECT-STATUS](../PROJECT-STATUS.md). طرح تجاری قبلی محفوظ؛ معماری اجرایی پیشنهادی در EXECUTION-ARCHITECTURE.md، بودجه پایلوت در RESOURCE-BUDGET.md. هیچ استقرار یا هزینه تصویب نشده.

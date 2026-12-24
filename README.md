@@ -2,7 +2,18 @@
 
 پروژه مستقل ساخت پلتفرم اشتراکی تحلیل بورس ایران با داشبورد، نمودارها، غربالگرهای تخصصی، اطلاعیه‌های کدال و دستیار تحلیل فارسی.
 
-**وضعیت: طراحی و مستندسازی؛ توسعه و استقرار آغاز نشده است.**
+**وضعیت: طراحی و ممیزی اولیه SQL؛ توسعه موتور و استقرار آغاز نشده است.**
+
+## از اینجا شروع کنید
+- [نقشه راه مرجع](MASTER-ROADMAP.md)
+- [وضعیت واقعی](PROJECT-STATUS.md)
+- [تصمیم‌ها](DECISIONS.md)
+- [تاریخچه](CHANGELOG.md)
+- [نقطه توقف](docs/RESUME-NEXT-SESSION.md)
+- [ممیزی](docs/DATA-AUDIT.md) و [آزمون‌ها](docs/TEST-RESULTS.md)
+- [منابع](docs/RESOURCE-INVENTORY.md) و [استقرار](docs/DEPLOYMENT-STATUS.md)
+
+اولویت اجرایی: موتور صنعت‌محور و پایلوت سیمان پیش از محصول تجاری؛ اولویت وب نسبت به MCP در فاز تجاری محفوظ است.
 
 ## تصمیم اصلی
 - **اولویت نخست:** کاربران در سایت ما با فیلترهای عددی و دستیار AI تحلیل انجام دهند. هوش مصنوعی فقط خروجی موتور محاسباتی را تفسیر می‌کند و مصرفش سهمیه دارد.
@@ -58,3 +69,7 @@ WordPress (سایت، عضویت، پرداخت، پنل) → Analysis Gateway (
 - [RESULTS-DATA-MODEL.md](docs/RESULTS-DATA-MODEL.md)
 - [PROCESSING-SCHEDULE.md](docs/PROCESSING-SCHEDULE.md)
 - [RESOURCE-BUDGET.md](docs/RESOURCE-BUDGET.md)
+
+
+## هماهنگی نسخه 0.3
+مرجع ترتیب اجرا و وضعیت جاری: [MASTER-ROADMAP](MASTER-ROADMAP.md) و [PROJECT-STATUS](PROJECT-STATUS.md).

@@ -34,3 +34,7 @@ ChatGPT App/MCP (فاز بعد) --> OAuth --> همان Analysis Gateway
 
 ## امنیت
 عدم انتشار کلید، محدودیت خروجی، audit، session timeout، CSRF/CORS مناسب، تصدیق webhook پرداخت، نرخ‌گذاری per-user، جلوگیری از SQL دلخواه و عبور از سهمیه. 
+
+
+## هماهنگی نسخه 0.3
+مرجع ترتیب اجرا و وضعیت جاری: [MASTER-ROADMAP](../MASTER-ROADMAP.md) و [PROJECT-STATUS](../PROJECT-STATUS.md). طرح تجاری قبلی محفوظ؛ معماری اجرایی پیشنهادی در EXECUTION-ARCHITECTURE.md، بودجه پایلوت در RESOURCE-BUDGET.md. هیچ استقرار یا هزینه تصویب نشده.
